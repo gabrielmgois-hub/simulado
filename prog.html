@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src=".//progg.js"defer></script>
+</head>
+
+<body>
+    <h1>calculo e custo de vinhos</h1>
+    <select id="opcao">
+        <option value="barril">calcule o barril</option>
+        <option value="garrafa">calcule a garrafa</option>
+    </select>
+    <h2>calculo da garrafa</h2>
+    <label for="raio">digite o raio</label><br>
+    <input type="text" id="raio"><br>
+    <br>
+    <label for="H">digite a altura</label><br>
+    <input type="text" id="H"><br>
+    <hr>
+    <h2>calculo do barril</h2><br>
+    <label for="Y">digite o diametro maior</label><br>
+    <input type="text" id="Y"><br>
+    <br>
+    <label for="Z">digite o diametro menor</label><br>
+    <input type="text" id="Z"><br>
+    <br>
+    <label for="Hcil">digite a altura do cilindro</label><br>
+    <input type="text" id="Hcil"><br>
+
+<button onclick="principal()">Calcular</button>
+<div id="resposta"></div>
+
+</body>
+
+</html>
